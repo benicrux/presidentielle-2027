@@ -1,0 +1,108 @@
+{
+ "mis_a_jour": "2026-12-12",
+ "premier_tour": [
+  {
+   "institut": "OpinionWay",
+   "terrain": "2026-12-08/09",
+   "echantillon": 945,
+   "scores": {
+    "Marine Le Pen": 34,
+    "Jean-Luc Mélenchon": 18,
+    "David Lisnard": 16,
+    "Raphaël Glucksmann": 12,
+    "Édouard Philippe": 7,
+    "Bruno Retailleau": 3,
+    "Éric Zemmour": 3,
+    "Gabriel Attal": 2,
+    "Nathalie Arthaud": 1,
+    "Fabien Roussel": 1,
+    "Marine Tondelier": 1,
+    "Teddy Riner": 1,
+    "Dominique de Villepin": 1,
+    "Nicolas Dupont-Aignan": 1
+   }
+  },
+  {
+   "institut": "Ifop",
+   "terrain": "2026-12-07/09",
+   "echantillon": 1884,
+   "scores": {
+    "Marine Le Pen": 31,
+    "Jean-Luc Mélenchon": 18,
+    "David Lisnard": 17,
+    "Raphaël Glucksmann": 10,
+    "Édouard Philippe": 7,
+    "Gabriel Attal": 3,
+    "Éric Zemmour": 3,
+    "Fabien Roussel": 2,
+    "Bruno Retailleau": 2,
+    "Nicolas Dupont-Aignan": 2,
+    "Marine Tondelier": 1.5,
+    "Teddy Riner": 1.5,
+    "Dominique de Villepin": 1.5,
+    "Natacha Polony": 1
+   }
+  },
+  {
+   "institut": "Odoxa",
+   "terrain": "2026-12-02/03",
+   "echantillon": 1302,
+   "scores": {
+    "Marine Le Pen": 30.5,
+    "Jean-Luc Mélenchon": 19.5,
+    "David Lisnard": 17.5,
+    "Raphaël Glucksmann": 11.5,
+    "Édouard Philippe": 9,
+    "Éric Zemmour": 3.5,
+    "Teddy Riner": 3,
+    "Marine Tondelier": 2,
+    "Nicolas Dupont-Aignan": 2,
+    "Fabien Roussel": 1,
+    "Nathalie Arthaud": 0.5
+   }
+  },
+  {
+   "institut": "Harris Interactive",
+   "terrain": "2026-12-02/03",
+   "echantillon": 2103,
+   "scores": {
+    "Marine Le Pen": 31,
+    "Jean-Luc Mélenchon": 17,
+    "David Lisnard": 16,
+    "Raphaël Glucksmann": 9,
+    "Édouard Philippe": 6,
+    "Gabriel Attal": 5,
+    "Éric Zemmour": 5,
+    "Bruno Retailleau": 4,
+    "Dominique de Villepin": 2,
+    "Nathalie Arthaud": 1,
+    "Fabien Roussel": 1,
+    "Marine Tondelier": 1,
+    "Teddy Riner": 1,
+    "Nicolas Dupont-Aignan": 1
+   }
+  },
+  {
+   "institut": "Ipsos",
+   "terrain": "2026-11-26/12-03",
+   "echantillon": 12490,
+   "scores": {
+    "Marine Le Pen": 29.5,
+    "Jean-Luc Mélenchon": 17.5,
+    "David Lisnard": 13.5,
+    "Raphaël Glucksmann": 11,
+    "Édouard Philippe": 7.5,
+    "Gabriel Attal": 3,
+    "Bruno Retailleau": 3,
+    "Éric Zemmour": 3,
+    "Marine Tondelier": 2.5,
+    "Dominique de Villepin": 2.5,
+    "Nicolas Dupont-Aignan": 2,
+    "Fabien Roussel": 2,
+    "Teddy Riner": 1.5,
+    "Natacha Polony": 1,
+    "Nathalie Arthaud": 0.5
+   }
+  }
+ ]
+}
